@@ -1,0 +1,7 @@
+﻿# Large archives (use Git LFS or release assets if needed)
+FYP 2.zip
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db

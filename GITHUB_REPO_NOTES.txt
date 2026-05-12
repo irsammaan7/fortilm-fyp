@@ -1,0 +1,3 @@
+﻿Suggested GitHub description:
+FortiLM final-year project: securing AI and trust (documentation + deliverables).
+
